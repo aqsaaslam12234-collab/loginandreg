@@ -1,6 +1,6 @@
-import LoginComponent from './components/LoginComponent'
-import './App.css'
 
+import './App.css'
+import LoginComponent from './components/LoginComponent'
 function App() {
   
 
@@ -9,6 +9,7 @@ function App() {
       <div >
 {/* <LoginRegform /> */}
 <LoginComponent />
+{/* <ProfileCard /> */}
       </div>
        
     </>
